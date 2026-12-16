@@ -11,7 +11,7 @@ Part of [#rustports](https://github.com/Bindles/bindles#rust-ports-rustports).
 Online: [GitHub][port-repo] · [Docs][port-docs] ·
 [How and why][port-blog] · [Map][port-map].
 
-[port-repo]: https://github.com/Bindles/nanoid
+[port-repo]: https://github.com/Bindles/rails-ports/tree/main/python-ports/crates/nanoid
 [port-docs]: https://bindles-rust-ports-7k5h3q.freebuff.site/docs/nanoid
 [port-blog]: https://bindles-rust-ports-7k5h3q.freebuff.site/blog/nanoid-how-and-why
 [port-map]: https://github.com/Bindles/bindles#rust-ports-rustports
